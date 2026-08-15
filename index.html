@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+
+    <style>
+        body {
+            font-family: Verdana, Geneva, Tahoma, sans-serif, sans-serif;
+            background-color: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .login-box {
+            background-color: rgb(247, 244, 245);
+            padding: 40px;
+            width: 500px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+            text-align: center;
+    }
+        h2 {
+            margin-bottom: 25px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            background-color: #fd00a9;
+            color: black;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #fd00a9;
+        }
+
+        #message {
+            margin-top: 10px;
+        }
+
+        /* Profile section */
+        #profile {
+            display: none;
+        }
+
+        #profile img {
+            width: 100%;
+            max-width: 500px;
+            height: auto;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+}
+
+        #profile h2 {
+            margin-bottom: 5px;
+        }
+
+        .logout-button {
+            background-color: #fd00a0;
+        }
+
+        .logout-button:hover {
+            background-color: #fd0000;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- LOGIN FORM -->
+    <div class="login-box" id="loginBox">
+
+        <h2>Login</h2>
+
+        <form id="loginForm">
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Username"
+                required
+            >
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Password"
+                required
+            >
+
+            <button type="submit">Login</button>
+
+        </form>
+
+        <p id="message"></p>
+
+    </div>
+
+
+    <!-- PROFILE AFTER LOGIN -->
+    <div class="login-box" id="profile">
+
+        <h2>🥳HOORAY!🥳</h2>
+
+        <!-- YOUR PICTURE -->
+        <img src="cha.jpg" alt="My Photo">
+
+        <h2> </h2>
+
+        <p>You have successfully logged in.</p>
+
+        <button class="logout-button" onclick="logout()">
+            Logout
+        </button>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
